@@ -20,7 +20,7 @@
 - [ncm2/ncm2-ultisnips](https://github.com/ncm2/ncm2-ultisnips)
 - [ncm2/ncm2-snipmate](https://github.com/ncm2/ncm2-snipmate)
 
-## Subscope detectioN
+## Subscope detection
 
 - [ncm2/ncm2-html-subscope](https://github.com/ncm2/ncm2-html-subscope)
 - [ncm2/ncm2-markdown-subscope](https://github.com/ncm2/ncm2-markdown-subscope)
