@@ -1,1 +1,34 @@
-Welcome to the ncm2 wiki!
+## Completion Source
+
+- general purpose
+    * [ncm2/ncm2-bufword](https://github.com/ncm2/ncm2-bufword)
+    * [ncm2/ncm2-path](https://github.com/ncm2/ncm2-path)
+    * [ncm2/ncm2-github](https://github.com/ncm2/ncm2-github)
+    * [ncm2/ncm2-tmux](https://github.com/ncm2/ncm2-tmux)
+    * [ncm2/ncm2-tagprefix](https://github.com/ncm2/ncm2-tagprefix)
+- css
+    * [ncm2/ncm2-cssomni](https://github.com/ncm2/ncm2-cssomni)
+- javascript
+    * [ncm2/ncm2-tern](https://github.com/ncm2/ncm2-tern)
+- python
+    * [ncm2/ncm2-jedi](https://github.com/ncm2/ncm2-jedi)
+- rust
+    * [ncm2/ncm2-racer](https://github.com/ncm2/ncm2-racer)
+
+## Snippet integration
+
+- [ncm2/ncm2-ultisnips](https://github.com/ncm2/ncm2-ultisnips)
+- [ncm2/ncm2-snipmate](https://github.com/ncm2/ncm2-snipmate)
+
+## Subscope detectioN
+
+- [ncm2/ncm2-html-subscope](https://github.com/ncm2/ncm2-html-subscope)
+- [ncm2/ncm2-markdown-subscope](https://github.com/ncm2/ncm2-markdown-subscope)
+- [ncm2/ncm2-rst-subscope](https://github.com/ncm2/ncm2-rst-subscope)
+
+## Utils
+
+- [ncm2/ncm2-abbrfuzzy](https://github.com/ncm2/ncm2-abbrfuzzy)
+- [ncm2/ncm2-match-highlight](https://github.com/ncm2/ncm2-match-highlight)
+- [ncm2/ncm2-highprio-pop](https://github.com/ncm2/ncm2-highprio-pop)
+
