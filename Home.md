@@ -15,7 +15,7 @@
 - rust
     * [ncm2/ncm2-racer](https://github.com/ncm2/ncm2-racer)
 - c/c++
-    *[ncm2/ncm2-clang](https://github.com/ncm2/ncm2-clang)
+    * [ncm2/ncm2-clang](https://github.com/ncm2/ncm2-clang)
 
 ## Snippet integration
 
