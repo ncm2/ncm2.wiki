@@ -17,6 +17,10 @@
 - c/c++
     * [ncm2/ncm2-clang](https://github.com/ncm2/ncm2-clang)
 
+## Language Server Protocol
+
+- [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim/pull/504)
+
 ## Snippet integration
 
 - [ncm2/ncm2-ultisnips](https://github.com/ncm2/ncm2-ultisnips)
