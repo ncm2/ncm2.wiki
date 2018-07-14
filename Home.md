@@ -7,6 +7,8 @@
     * [ncm2/ncm2-tmux](https://github.com/ncm2/ncm2-tmux)
     * [ncm2/ncm2-tagprefix](https://github.com/ncm2/ncm2-tagprefix)
     * [filipekiss/ncm2-look.vim](https://github.com/filipekiss/ncm2-look.vim)
+    * [jsfaint/ncm2-syntax](https://github.com/jsfaint/ncm2-syntax)
+    * [jsfaint/gen_tags.vim](https://github.com/jsfaint/gen_tags.vim/pull/63)
 - css
     * [ncm2/ncm2-cssomni](https://github.com/ncm2/ncm2-cssomni)
 - javascript
@@ -20,6 +22,10 @@
     * [ncm2/ncm2-pyclang](https://github.com/ncm2/ncm2-pyclang)
 - LaTex
     * [config](https://www.reddit.com/r/vim/comments/8ws2kl/nvimcompletionmanager_is_now_ncm2/e27nt9k/) based on [lervag/vimtex](https://github.com/lervag/vimtex)
+- vimscript
+    * [jsfaint/ncm2-vim](https://github.com/jsfaint/ncm2-vim)
+- golang
+    * [ncm2/ncm2-go](https://github.com/ncm2/ncm2-go)
 
 ## Language Server Protocol
 
