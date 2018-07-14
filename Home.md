@@ -38,7 +38,7 @@
 
 ## Utils
 
-- [ncm2/ncm2-abbrfuzzy](https://github.com/ncm2/ncm2-abbrfuzzy)
+- ~~[ncm2/ncm2-abbrfuzzy](https://github.com/ncm2/ncm2-abbrfuzzy)~~ (this is now builtin)
 - [ncm2/ncm2-match-highlight](https://github.com/ncm2/ncm2-match-highlight)
 - [ncm2/ncm2-highprio-pop](https://github.com/ncm2/ncm2-highprio-pop)
 
