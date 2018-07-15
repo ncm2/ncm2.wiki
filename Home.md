@@ -21,7 +21,7 @@
     * ~~[ncm2/ncm2-clang](https://github.com/ncm2/ncm2-clang)~~
     * [ncm2/ncm2-pyclang](https://github.com/ncm2/ncm2-pyclang)
 - LaTex
-    * [config](https://www.reddit.com/r/vim/comments/8ws2kl/nvimcompletionmanager_is_now_ncm2/e27nt9k/) based on [lervag/vimtex](https://github.com/lervag/vimtex)
+    * [config](https://github.com/ncm2/ncm2/pull/23) based on [lervag/vimtex](https://github.com/lervag/vimtex)
 - vimscript
     * [jsfaint/ncm2-vim](https://github.com/jsfaint/ncm2-vim)
 - golang
