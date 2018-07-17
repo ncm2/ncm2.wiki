@@ -7,9 +7,9 @@
     * [ncm2/ncm2-tmux](https://github.com/ncm2/ncm2-tmux)
     * [ncm2/ncm2-tagprefix](https://github.com/ncm2/ncm2-tagprefix)
     * [filipekiss/ncm2-look.vim](https://github.com/filipekiss/ncm2-look.vim)
-    * [jsfaint/ncm2-syntax](https://github.com/jsfaint/ncm2-syntax)
-    * [jsfaint/gen_tags.vim](https://github.com/jsfaint/gen_tags.vim/pull/63)
-    * [jsfaint/ncm2-neoinclude](https://github.com/jsfaint/ncm2-neoinclude)
+    * [jsfaint/gen_tags.vim](https://github.com/jsfaint/gen_tags.vim)
+    * [ncm2/ncm2-syntax](https://github.com/ncm2/ncm2-syntax)
+    * [ncm2/ncm2-neoinclude](https://github.com/ncm2/ncm2-neoinclude)
 - css
     * [ncm2/ncm2-cssomni](https://github.com/ncm2/ncm2-cssomni)
 - javascript
@@ -24,7 +24,7 @@
 - LaTex
     * [config](https://github.com/ncm2/ncm2/pull/23) based on [lervag/vimtex](https://github.com/lervag/vimtex)
 - vimscript
-    * [jsfaint/ncm2-vim](https://github.com/jsfaint/ncm2-vim)
+    * [ncm2/ncm2-vim](https://github.com/ncm2/ncm2-vim)
 - golang
     * [ncm2/ncm2-go](https://github.com/ncm2/ncm2-go)
 
