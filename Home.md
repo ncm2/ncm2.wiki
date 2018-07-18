@@ -14,6 +14,8 @@
     * [ncm2/ncm2-cssomni](https://github.com/ncm2/ncm2-cssomni)
 - javascript
     * [ncm2/ncm2-tern](https://github.com/ncm2/ncm2-tern)
+- typescript
+    * [mhartington/nvim-typescript](https://github.com/mhartington/nvim-typescript/pull/161)
 - python
     * [ncm2/ncm2-jedi](https://github.com/ncm2/ncm2-jedi)
 - rust
