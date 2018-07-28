@@ -1,3 +1,8 @@
+## Language Servers for Completion
+
+- [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim/pull/504)
+  * guide: [Using Language Servers within NeoVim](https://jacky.wtf/weblog/language-client-and-neovim/)
+
 ## Completion Source
 
 - general purpose
@@ -30,10 +35,6 @@
     * [ncm2/ncm2-vim](https://github.com/ncm2/ncm2-vim)
 - golang
     * [ncm2/ncm2-go](https://github.com/ncm2/ncm2-go)
-
-## Language Server Protocol
-
-- [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim/pull/504)
 
 ## Snippet integration
 
