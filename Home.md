@@ -38,6 +38,8 @@
     * [ncm2/ncm2-vim](https://github.com/ncm2/ncm2-vim)
 - golang
     * [ncm2/ncm2-go](https://github.com/ncm2/ncm2-go)
+- php
+    * [phpactor/ncm2-phpactor](https://github.com/phpactor/ncm2-phpactor)
 
 ## Snippet integration
 
