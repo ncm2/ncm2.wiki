@@ -1,4 +1,4 @@
-## Language Servers for Completion
+## Language Server for Completion
 
 - [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim/pull/504)
   * guide: [Using Language Servers within NeoVim](https://jacky.wtf/weblog/language-client-and-neovim/)
