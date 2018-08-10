@@ -19,6 +19,7 @@
     * [ncm2/ncm2-syntax](https://github.com/ncm2/ncm2-syntax)
     * [ncm2/ncm2-neoinclude](https://github.com/ncm2/ncm2-neoinclude)
     * [wellle/tmux-complete.vim](https://github.com/wellle/tmux-complete.vim)
+    * [yuki-ycino/ncm2-dictionary]( https://github.com/yuki-ycino/ncm2-dictionary)
 - css
     * [ncm2/ncm2-cssomni](https://github.com/ncm2/ncm2-cssomni)
 - javascript
