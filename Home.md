@@ -16,7 +16,7 @@
     * [ncm2/ncm2-tmux](https://github.com/ncm2/ncm2-tmux)
     * [ncm2/ncm2-tagprefix](https://github.com/ncm2/ncm2-tagprefix)
     * [filipekiss/ncm2-look.vim](https://github.com/filipekiss/ncm2-look.vim)
-    * [jsfaint/gen_tags.vim](https://github.com/jsfaint/gen_tags.vim)
+    * [ncm2/ncm2-gtags](https://github.com/ncm2/ncm2-gtags)
     * [ncm2/ncm2-syntax](https://github.com/ncm2/ncm2-syntax)
     * [ncm2/ncm2-neoinclude](https://github.com/ncm2/ncm2-neoinclude)
     * [wellle/tmux-complete.vim](https://github.com/wellle/tmux-complete.vim)
