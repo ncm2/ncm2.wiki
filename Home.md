@@ -42,6 +42,8 @@
     * [ncm2/ncm2-go](https://github.com/ncm2/ncm2-go)
 - php
     * [phpactor/ncm2-phpactor](https://github.com/phpactor/ncm2-phpactor)
+- java
+    * [ObserverOfTime/ncm2-jc2](https://github.com/ObserverOfTime/ncm2-jc2)
 
 ## Snippet integration
 
