@@ -44,6 +44,8 @@
     * [phpactor/ncm2-phpactor](https://github.com/phpactor/ncm2-phpactor)
 - java
     * [ObserverOfTime/ncm2-jc2](https://github.com/ObserverOfTime/ncm2-jc2)
+- R
+    * [gaalcaras/ncm-R](https://github.com/gaalcaras/ncm-R)
 
 ## Snippet integration
 
