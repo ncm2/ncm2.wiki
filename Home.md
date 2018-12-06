@@ -22,6 +22,7 @@
     * [wellle/tmux-complete.vim](https://github.com/wellle/tmux-complete.vim)
     * [yuki-ycino/ncm2-dictionary]( https://github.com/yuki-ycino/ncm2-dictionary)
     * [fgrsnau/ncm2-aspell](https://github.com/fgrsnau/ncm2-aspell)
+    * [fgrsnau/ncm2-otherbuf](https://github.com/fgrsnau/ncm2-otherbuf)
 - css
     * [ncm2/ncm2-cssomni](https://github.com/ncm2/ncm2-cssomni)
 - javascript
