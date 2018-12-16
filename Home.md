@@ -36,6 +36,8 @@
 - c/c++
     * ~~[ncm2/ncm2-clang](https://github.com/ncm2/ncm2-clang)~~
     * [ncm2/ncm2-pyclang](https://github.com/ncm2/ncm2-pyclang)
+- dlang
+    * [viniarck/ncm2-d](https://github.com/viniarck/ncm2-d)
 - LaTex
     * [config](https://github.com/ncm2/ncm2/pull/23) based on [lervag/vimtex](https://github.com/lervag/vimtex)
 - vimscript
