@@ -50,6 +50,8 @@
     * [ObserverOfTime/ncm2-jc2](https://github.com/ObserverOfTime/ncm2-jc2)
 - R
     * [gaalcaras/ncm-R](https://github.com/gaalcaras/ncm-R)
+- elixir
+    * [pbogut/ncm2-alchemist](https://github.com/pbogut/ncm2-alchemist)
 
 ## Snippet integration
 
