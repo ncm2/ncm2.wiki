@@ -58,6 +58,7 @@
 
 - [ncm2/ncm2-ultisnips](https://github.com/ncm2/ncm2-ultisnips)
 - [ncm2/ncm2-snipmate](https://github.com/ncm2/ncm2-snipmate)
+- [ncm2/ncm2-neosnippet](https://github.com/ncm2/ncm2-neosnippet)
 
 ## Subscope detection
 
