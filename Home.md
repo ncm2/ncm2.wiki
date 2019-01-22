@@ -72,6 +72,6 @@
 - [ncm2/ncm2-match-highlight](https://github.com/ncm2/ncm2-match-highlight)
 - [ncm2/ncm2-highprio-pop](https://github.com/ncm2/ncm2-highprio-pop)
 
-## Compability issues
-- [Working with auto-pairs](https://github.com/ncm2/ncm2/issues/129)
+## Compability issues with other plugins
+- [#129 auto-pairs](https://github.com/ncm2/ncm2/issues/129)
 
