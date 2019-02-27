@@ -3,7 +3,7 @@
 - [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim/pull/504)
   * guide: [Using Language Servers within NeoVim](https://jacky.wtf/weblog/language-client-and-neovim/)
   * customize for ncm2: [#60](https://github.com/ncm2/ncm2/issues/60)
-- [ncm2-vim-lsp](https://github.com/ncm2/ncm2-vim-lsp) for [prabirshrestha/vim-lsp](https://github.com/ncm2/ncm2-vim-lsp)
+- [ncm2-vim-lsp](https://github.com/ncm2/ncm2-vim-lsp) for [prabirshrestha/vim-lsp](https://github.com/prabirshrestha/vim-lsp)
   * demo: https://github.com/ncm2/ncm2/issues/36
 
 
