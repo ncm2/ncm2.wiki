@@ -53,6 +53,8 @@
     * [gaalcaras/ncm-R](https://github.com/gaalcaras/ncm-R)
 - elixir
     * [pbogut/ncm2-alchemist](https://github.com/pbogut/ncm2-alchemist)
+- Common Lisp
+    * [HiPhish/ncm2-vlime](https://github.com/HiPhish/ncm2-vlime)
 
 ## Snippet integration
 
