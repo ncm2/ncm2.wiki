@@ -77,3 +77,6 @@
 ## Compability issues with other plugins
 - [#129 auto-pairs](https://github.com/ncm2/ncm2/issues/129)
 
+## Others
+- [#163 \<CR\> mapping](https://github.com/ncm2/ncm2/issues/163)
+
