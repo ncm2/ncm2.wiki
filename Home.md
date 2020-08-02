@@ -13,6 +13,7 @@
     * [ncm2/ncm2-bufword](https://github.com/ncm2/ncm2-bufword)
     * [ncm2/ncm2-path](https://github.com/ncm2/ncm2-path)
     * [ncm2/ncm2-github](https://github.com/ncm2/ncm2-github)
+    * [ncm2/ncm2-github-emoji](https://github.com/subnut/ncm2-github-emoji)
     * [ncm2/ncm2-tmux](https://github.com/ncm2/ncm2-tmux)
     * [ncm2/ncm2-tagprefix](https://github.com/ncm2/ncm2-tagprefix)
     * [filipekiss/ncm2-look.vim](https://github.com/filipekiss/ncm2-look.vim)
