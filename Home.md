@@ -26,6 +26,7 @@
     * [fgrsnau/ncm2-otherbuf](https://github.com/fgrsnau/ncm2-otherbuf)
     * [loonies/ncm2-ledger](https://github.com/loonies/ncm2-ledger)
     * [ncm2-yoink](https://github.com/svermeulen/ncm2-yoink) (yank history)
+    * [ncm2-bufline](https://github.com/TyberiusPrime/ncm2-bufline) (line completion)
 - css
     * [ncm2/ncm2-cssomni](https://github.com/ncm2/ncm2-cssomni)
 - javascript
