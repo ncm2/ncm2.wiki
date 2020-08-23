@@ -58,6 +58,8 @@
     * [pbogut/ncm2-alchemist](https://github.com/pbogut/ncm2-alchemist)
 - Common Lisp
     * [HiPhish/ncm2-vlime](https://github.com/HiPhish/ncm2-vlime)
+- Markdown
+    * [oncomouse/ncm2-biblatex](https://github.com/oncomouse/ncm2-biblatex)
 
 ## Snippet integration
 
