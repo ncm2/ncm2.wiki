@@ -60,6 +60,8 @@
     * [HiPhish/ncm2-vlime](https://github.com/HiPhish/ncm2-vlime)
 - Markdown
     * [oncomouse/ncm2-biblatex](https://github.com/oncomouse/ncm2-biblatex)
+- Ebuilds
+    * [VTimofeenko/ncm2-ebuild](https://github.com/VTimofeenko/ncm2-ebuild)
 
 ## Snippet integration
 
